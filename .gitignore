@@ -1,0 +1,8 @@
+post.txt
+__pycache__/
+extraction.*
+.env*
+
+.venv/
+mes_donnees/
+.DS_Store
