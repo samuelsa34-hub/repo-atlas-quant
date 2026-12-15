@@ -1,0 +1,102 @@
+[
+  {
+    "id": "01",
+    "projet": "recogardtech/AutoPilotPM",
+    "url": "https://github.com/recogardtech/AutoPilotPM",
+    "categorie": "Agent IA",
+    "licence": "MIT",
+    "technologie": "Node.js 22+, Python selon les modules",
+    "demarrage": "Après revue du code, utiliser `npm install` puis `npm run build` dans une sandbox.",
+    "etude": "Demander un résumé du carnet et vérifier les niveaux cités à la main. Le terminal peut lancer des commandes. Ne lui donner aucun secret."
+  },
+  {
+    "id": "02",
+    "projet": "Jon-Becker/prediction-market-analysis",
+    "url": "https://github.com/Jon-Becker/prediction-market-analysis",
+    "categorie": "Historique",
+    "licence": "MIT",
+    "technologie": "Python 3.9+, uv, Parquet",
+    "demarrage": "`uv sync` installe les dépendances. `make setup` télécharge et extrait 36 Gio compressés. Prévoir davantage de place après extraction.",
+    "etude": "Contrôler la disponibilité des horodatages et des identifiants de contrats. Les transactions seules ne permettent pas de reconstruire la file des ordres."
+  },
+  {
+    "id": "03",
+    "projet": "evan-kolberg/prediction-market-backtesting",
+    "url": "https://github.com/evan-kolberg/prediction-market-backtesting",
+    "categorie": "Backtesting",
+    "licence": "Plusieurs licences · MIT, GPL-3.0, LGPL-3.0 à vérifier par composant",
+    "technologie": "Python 3.13, Rust, NautilusTrader",
+    "demarrage": "Pour la version 4.1 alpha, lancer `make install` puis `make native-develop`. Voir la section Setup avant `make backtest`.",
+    "etude": "Rejouer les carnets sur une période réservée. Vérifier la compatibilité des données du projet 02 avant import. Comparer les résultats avec et sans latence."
+  },
+  {
+    "id": "04",
+    "projet": "ent0n29/polybot",
+    "url": "https://github.com/ent0n29/polybot",
+    "categorie": "Analyse des portefeuilles",
+    "licence": "MIT",
+    "technologie": "Java 21, Maven 3.8+, Docker Compose, Python 3.11+",
+    "demarrage": "Commencer par les scripts de recherche. Examiner les services Docker et les profils Spring avant tout démarrage.",
+    "etude": "Former une cohorte à une date passée et inclure les portefeuilles devenus inactifs. Vérifier si la performance subsiste hors échantillon."
+  },
+  {
+    "id": "05",
+    "projet": "tarpboi/Prediction-Markets-Trading-Bot-Toolkits",
+    "url": "https://github.com/tarpboi/Prediction-Markets-Trading-Bot-Toolkits",
+    "categorie": "Automatisation",
+    "licence": "MIT",
+    "technologie": "Rust, Cargo",
+    "demarrage": "Lire le manifeste puis utiliser `cargo check` dans un environnement isolé pour contrôler la compilation sans lancer le bot.",
+    "etude": "Le mainteneur présente le copy trading comme prêt et neuf autres stratégies en développement. Tester sur papier le décalage entre un signal et sa réception."
+  },
+  {
+    "id": "06",
+    "projet": "lihanyu81/polymarket_lp_tool",
+    "url": "https://github.com/lihanyu81/polymarket_lp_tool",
+    "categorie": "Liquidité",
+    "licence": "Licence non identifiée",
+    "technologie": "Rust expérimental, Python historique",
+    "demarrage": "Examiner le dossier `rust_mm_bot` et son manifeste Cargo. Conserver la version Python comme référence.",
+    "etude": "Simuler les remplacements sur carnet enregistré. Ventiler récompenses, spread, frais et pertes liées aux mouvements du marché."
+  },
+  {
+    "id": "07",
+    "projet": "caiovicentino/polymarket-mcp-server",
+    "url": "https://github.com/caiovicentino/polymarket-mcp-server",
+    "categorie": "Interface Claude",
+    "licence": "MIT",
+    "technologie": "Python 3.10+, MCP",
+    "demarrage": "Examiner le script avant utilisation. Le dépôt documente `./install.sh --demo` pour une consultation sans portefeuille.",
+    "etude": "Comparer les réponses de Claude à une capture datée du carnet. Vérifier que seules les fonctions de lecture sont exposées."
+  },
+  {
+    "id": "08",
+    "projet": "yangyuan-zhen/PolyWeather",
+    "url": "https://github.com/yangyuan-zhen/PolyWeather",
+    "categorie": "Météo",
+    "licence": "AGPL-3.0 uniquement depuis le 30 mars 2026",
+    "technologie": "Docker Compose, SQLite, interface npm",
+    "demarrage": "Lire la configuration des services et des volumes puis examiner `docker compose config` sans secrets.",
+    "etude": "Associer le contrat à la station de résolution. Conserver le fuseau, les arrondis et la date de diffusion de chaque prévision pour éviter toute information future."
+  },
+  {
+    "id": "09",
+    "projet": "TauricResearch/TradingAgents",
+    "url": "https://github.com/TauricResearch/TradingAgents",
+    "categorie": "Recherche multi-agents",
+    "licence": "Apache-2.0",
+    "technologie": "CLI npm, API Tauric",
+    "demarrage": "La documentation propose `npm i -g @tauric/tradingagents` et requiert une clé Tauric. Vérifier les coûts avant utilisation.",
+    "etude": "Comparer la prévision collective à une référence simple sur les mêmes données datées. Ce cadre généraliste nécessite une adaptation aux contrats binaires."
+  },
+  {
+    "id": "10",
+    "projet": "aarora4/Awesome-Prediction-Market-Tools",
+    "url": "https://github.com/aarora4/Awesome-Prediction-Market-Tools",
+    "categorie": "Annuaire",
+    "licence": "Licence non identifiée",
+    "technologie": "Markdown",
+    "demarrage": "Lire directement le README. Aucune installation nécessaire pour parcourir la liste.",
+    "etude": "Chercher des sources de carnets historiques. Contrôler la couverture, les tarifs et les licences de chaque ressource avant intégration."
+  }
+]
