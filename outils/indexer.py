@@ -5,14 +5,23 @@ from urllib.parse import urlsplit
 def collect(text):
     links, repos = {}, {}
     for value in re.findall(r"""(?i)(?:https?://|\b(?:www\.)?github\.com/)[^\s<>"'«»]+""", text):
+        # Social posts often abbreviate links. Never invent a repository from a prefix.
+        if "…" in value or "..." in value:
+            continue
         url = value.rstrip(".,;:!?]…")
         while url.endswith(")") and url.count(")") > url.count("("):
             url = url[:-1]
         if "://" not in url:
             url = "https://" + url
+        try:
+            parsed = urlsplit(url)
+            host = parsed.hostname
+        except ValueError:
+            continue
+        if not host:
+            continue
         links[url] = None
-        parsed = urlsplit(url)
-        if parsed.hostname in ("github.com", "www.github.com"):
+        if host in ("github.com", "www.github.com"):
             match = re.match(r"^/([\w-]+)/([\w.-]+)(?:/|$)", parsed.path)
             if match and match[1].lower() not in ("orgs","users","topics","search","settings","features","marketplace","collections","sponsors"):
                 name = re.sub(r"\.git$", "", match[0].strip("/"), flags=re.I)
