@@ -1,5 +1,11 @@
 # Repo Atlas Quant · Marchés prédictifs
 
+**[Télécharger le cours interactif Atlas-Quant.html](https://github.com/samuelsa34-hub/repo-atlas-quant/raw/refs/heads/main/Atlas-Quant.html)** · [Voir le fichier sur GitHub](Atlas-Quant.html)
+
+Enregistre le fichier HTML puis ouvre-le dans un navigateur avec JavaScript activé. Si tu vois le code source, utilise le bouton de téléchargement du fichier sur GitHub. Les exercices fonctionnent hors ligne, sans installer Python.
+
+Les neuf chapitres couvrent la valeur d’un contrat binaire, le carnet, le pricing des calls et puts, le score de Brier, les quinze modèles, les dix dépôts, l’installation, le code et un quiz corrigé. Les exemples sont fictifs et les frais sont paramétrables. Les captures montrent les simulateurs du cours.
+
 **[Commencer ici · Guide pas à pas](GUIDE.md)**
 
 [Guide des 15 modèles](modeles.md) · [Exemples Python](outils/modeles.py)
